@@ -1,0 +1,797 @@
+{
+  "generatedAt": "2026-12-08T07:48:17.088Z",
+  "dryRun": false,
+  "summary": {
+    "totalScanned": 177,
+    "alreadyHadPdf": 25,
+    "missingPdf": 152,
+    "pdfsFound": 3,
+    "pdfsIntegrated": 3,
+    "unavailable": 63,
+    "manualVerification": 83,
+    "failed": 3
+  },
+  "integrated": [
+    {
+      "id": "acc-bitzer-4pes-12y-40p-compressor",
+      "name": "Bitzer 4pes 12y 40p Compressor",
+      "model": "4PES",
+      "pdfUrl": "/datasheets/bitzer-4pes-datasheet.pdf",
+      "sourceUrl": "https://www.gradius-remanufacturing.com/assets/files/FR_FT_4PES-12Y.pdf",
+      "bytes": 568565
+    },
+    {
+      "id": "acc-bitzer-chiller-compressor-4ces-9y",
+      "name": "Bitzer Chiller Compressor 4ces 9y",
+      "model": "4CES",
+      "pdfUrl": "/datasheets/bitzer-4ces-datasheet.pdf",
+      "sourceUrl": "https://www.gradius-remanufacturing.com/assets/files/FR_FT_4CES-9Y.pdf",
+      "bytes": 570145
+    },
+    {
+      "id": "acc-semi-hermetic-compressor-bitzer-2ces-3y-40s",
+      "name": "Semi Hermetic Compressor Bitzer 2ces 3y 40s",
+      "model": "2CES",
+      "pdfUrl": "/datasheets/bitzer-2ces-datasheet.pdf",
+      "sourceUrl": "https://www.gradius-remanufacturing.com/assets/files/FR_FT_2CES-3Y.pdf",
+      "bytes": 523178
+    }
+  ],
+  "unavailable": [
+    {
+      "id": "daikin-jt160g-p8y1",
+      "name": "Daikin Scroll Compressor JT160G-P8Y1",
+      "model": "JT160G-P8Y1"
+    },
+    {
+      "id": "daikin-vrv-inverter-jt300",
+      "name": "Daikin Inverter Scroll Compressor JT300",
+      "model": "JT300"
+    },
+    {
+      "id": "legacy-06-anb52fkrmt-ac-compressor",
+      "name": "ANB52FKRMT AC Compressor",
+      "model": "ANB52FKRMT"
+    },
+    {
+      "id": "legacy-09-hitachi-rotary-compressor-1-5-ton",
+      "name": "Hitachi Rotary Compressor 1.5 Ton",
+      "model": "HIT-1.5TR"
+    },
+    {
+      "id": "legacy-12-zr190-emerson-copeland",
+      "name": "Copeland Scroll Compressor ZR190",
+      "model": "ZR190"
+    },
+    {
+      "id": "legacy-16-danfoss-sm185s4rc-scroll-compressor",
+      "name": "Danfoss Performer Scroll Compressor SM185S4RC",
+      "model": "SM185S4RC"
+    },
+    {
+      "id": "legacy-17-rotary-1-5-ton-r22-gmcc",
+      "name": "GMCC Rotary Compressor 1.5 Ton R22",
+      "model": "GMCC-1.5TR"
+    },
+    {
+      "id": "legacy-18-daikin-jt300d-scroll-compressor",
+      "name": "Daikin Scroll Compressor JT300D",
+      "model": "JT300D"
+    },
+    {
+      "id": "legacy-19-daikin-jt125-scroll-compressor",
+      "name": "Daikin Scroll Compressor JT125",
+      "model": "JT125"
+    },
+    {
+      "id": "legacy-20-zf15k4e-emerson-copeland",
+      "name": "Copeland Low-Temp Scroll Compressor ZF15K4E",
+      "model": "ZF15K4E"
+    },
+    {
+      "id": "legacy-21-mitsubishi-rb233-rotary-compressor",
+      "name": "Mitsubishi Rotary Compressor RB233",
+      "model": "RB233"
+    },
+    {
+      "id": "legacy-22-hnb83fb-ye-c-mitsubishi-electric-compressor",
+      "name": "Mitsubishi Electric Compressor HNB83FB-YE-C",
+      "model": "HNB83FB-YE-C"
+    },
+    {
+      "id": "legacy-27-mitsubishi-tnb306fpgmt-ac-compressor",
+      "name": "Mitsubishi Twin-Rotary Compressor TNB306FPGMT",
+      "model": "TNB306FPGMT"
+    },
+    {
+      "id": "legacy-29-1-5-ton-mitsubishi-sci-rotary-compressor",
+      "name": "1.5 Ton Mitsubishi SCI Rotary Compressor",
+      "model": "SCI-1.5TR"
+    },
+    {
+      "id": "legacy-32-1-ton-rotary-highly-compressor",
+      "name": "1 Ton Rotary Highly Compressor",
+      "model": "HIGHLY-1TR"
+    },
+    {
+      "id": "legacy-35-gmcc-2-0-tr-rotary-r22-compressor-24840-btu",
+      "name": "GMCC 2.0 TR Rotary R22 Compressor (24,840 BTU/h)",
+      "model": "GMCC-2.0TR-24840"
+    },
+    {
+      "id": "legacy-36-emerson-copeland-compressor-kcn-463",
+      "name": "Copeland Hermetic Reciprocating Compressor KCN 463",
+      "model": "KCN 463"
+    },
+    {
+      "id": "legacy-38-sbn453-panasonic-scroll",
+      "name": "Panasonic Commercial Scroll Compressor SBN453",
+      "model": "SBN453"
+    },
+    {
+      "id": "legacy-40-jt15-daikin-dc-compressor",
+      "name": "Daikin DC Inverter Compressor JT15",
+      "model": "JT15"
+    },
+    {
+      "id": "acc-bitzer-4ees-4y-semi-hermatic-compressors",
+      "name": "Bitzer 4ees 4y Semi Hermatic Compressors",
+      "model": "4EES"
+    },
+    {
+      "id": "acc-cr-22-emerson-reciprocating-compressor",
+      "name": "Copeland Cr 22 Emerson Reciprocating Compressor",
+      "model": "CR-22-EMERSON"
+    },
+    {
+      "id": "acc-cr30-2-ton-emerson-copeland-compressor",
+      "name": "Cr30 2 TON Emerson Copeland Compressor",
+      "model": "CR30"
+    },
+    {
+      "id": "acc-daikin-jt265d-scroll-compressor",
+      "name": "Daikin Jt265d Scroll Compressor",
+      "model": "JT265D"
+    },
+    {
+      "id": "acc-emerson-compressor-model-cr-42-k6m-tfm",
+      "name": "Copeland Emerson Compressor Model Cr 42 K6m Tfm",
+      "model": "K6M"
+    },
+    {
+      "id": "acc-emerson-copeland-compressor-vr61",
+      "name": "Emerson Copeland Compressor Vr61",
+      "model": "VR61"
+    },
+    {
+      "id": "acc-emerson-copeland-zr72kc-tfd-522-5-ton-compressor",
+      "name": "Emerson Copeland Zr72kc Tfd 522.5 TON Compressor",
+      "model": "ZR72KC"
+    },
+    {
+      "id": "acc-emerson-copland-cr62kqm-tfd",
+      "name": "Copeland Emerson Copland Cr62kqm Tfd",
+      "model": "CR62KQM"
+    },
+    {
+      "id": "acc-emerson-zr61kctdf522-scroll-compressor",
+      "name": "Copeland Emerson Zr61kctdf522 Scroll Compressor",
+      "model": "ZR61KCTDF522"
+    },
+    {
+      "id": "acc-gmcc-2-0-tr-rotary-r22-compressor-24840-btu",
+      "name": "Gmcc 2 0 TR Rotary R22 Compressor 24840 Btu",
+      "model": "R22"
+    },
+    {
+      "id": "acc-highly-ate800-dc-inverter-rotary",
+      "name": "Highly Ate800 DC Inverter Rotary",
+      "model": "ATE800"
+    },
+    {
+      "id": "acc-highly-ath356-rotary",
+      "name": "Highly Ath356 Rotary",
+      "model": "ATH356"
+    },
+    {
+      "id": "acc-highly-gsh218uy-compressor",
+      "name": "Highly Gsh218uy Compressor",
+      "model": "GSH218UY"
+    },
+    {
+      "id": "acc-highly-te800rc-rotary-scroll-compressor",
+      "name": "Highly Te800rc Rotary Scroll Compressor",
+      "model": "TE800RC"
+    },
+    {
+      "id": "acc-highly-whp18000asc-rotary-compressor",
+      "name": "Highly Whp18000asc Rotary Compressor",
+      "model": "WHP18000ASC"
+    },
+    {
+      "id": "acc-hitachi-603-scroll-compressor",
+      "name": "Hitachi 603 Scroll Compressor",
+      "model": "HITACHI-603-SCROLL"
+    },
+    {
+      "id": "acc-hlj072t4lc6-danfoss-compressor",
+      "name": "Hlj072t4lc6 Danfoss Compressor",
+      "model": "HLJ072T4LC6"
+    },
+    {
+      "id": "acc-hrm042-danfoss-scroll-compressor",
+      "name": "Hrm042 Danfoss Scroll Compressor",
+      "model": "HRM042"
+    },
+    {
+      "id": "acc-kcj498-emerson-compressor",
+      "name": "Copeland Kcj498 Emerson Compressor",
+      "model": "KCJ498"
+    },
+    {
+      "id": "acc-lg-rotary-compressor-1-5tr",
+      "name": "Lg Rotary Compressor 1 5tr",
+      "model": "5TR"
+    },
+    {
+      "id": "acc-ltz40hl4ave-danfoss-scroll-compressor",
+      "name": "Ltz40hl4ave Danfoss Scroll Compressor",
+      "model": "LTZ40HL4AVE"
+    },
+    {
+      "id": "acc-mitsubishi-rb174-rotary-compressor",
+      "name": "Mitsubishi Rb174 Rotary Compressor",
+      "model": "RB174"
+    },
+    {
+      "id": "acc-mtz125-danfoss-compressor",
+      "name": "Mtz125 Danfoss Compressor",
+      "model": "MTZ125"
+    },
+    {
+      "id": "acc-panasonic-2-ton-rotary-compressor",
+      "name": "Panasonic 2 TON Rotary Compressor",
+      "model": "PANASONIC-2-TON"
+    },
+    {
+      "id": "acc-panasonic-2p21t225az-rotary-compressor",
+      "name": "Panasonic 2p21t225az Rotary Compressor",
+      "model": "2P21T225AZ"
+    },
+    {
+      "id": "acc-panasonic-2v42s225aua-rotary-compressor",
+      "name": "Panasonic 2v42s225aua Rotary Compressor",
+      "model": "2V42S225AUA"
+    },
+    {
+      "id": "acc-panasonic-sb453-scroll-compressor",
+      "name": "Panasonic Sb453 Scroll Compressor",
+      "model": "SB453"
+    },
+    {
+      "id": "acc-samsung-rotary-ds4g-dc-inverter-rotary",
+      "name": "Samsung Rotary Ds4g DC Inverter Rotary",
+      "model": "DS4G"
+    },
+    {
+      "id": "acc-sm110-danfoss-scroll-compressor",
+      "name": "Sm110 Danfoss Scroll Compressor",
+      "model": "SM110"
+    },
+    {
+      "id": "acc-sm160-danfoss-small-domb-compressor",
+      "name": "Sm160 Danfoss Small Domb Compressor",
+      "model": "SM160"
+    },
+    {
+      "id": "acc-sy-240-danfoss-scroll-compressor",
+      "name": "Sy 240 Danfoss Scroll Compressor",
+      "model": "SY-240-DANFOSS"
+    },
+    {
+      "id": "acc-sy240-danfoss-compressor",
+      "name": "Sy240 Danfoss Compressor",
+      "model": "SY240"
+    },
+    {
+      "id": "acc-sy300-danfoss-scroll-compressor",
+      "name": "Sy300 Danfoss Scroll Compressor",
+      "model": "SY300"
+    },
+    {
+      "id": "acc-tecumseh-aw235-recip-compressor",
+      "name": "Tecumseh Aw235 RECIP Compressor",
+      "model": "AW235"
+    },
+    {
+      "id": "acc-tecumseh-aw235th-compressor",
+      "name": "Tecumseh Aw235th Compressor",
+      "model": "AW235TH"
+    },
+    {
+      "id": "acc-vzh044-danfoss-compressor",
+      "name": "Vzh044 Danfoss Compressor",
+      "model": "VZH044"
+    },
+    {
+      "id": "acc-zp103kce-emerson-scroll-compresssor",
+      "name": "Copeland Zp103kce Emerson Scroll Compresssor",
+      "model": "ZP103KCE"
+    },
+    {
+      "id": "acc-zp295kce-emerson-scroll-compressor",
+      "name": "Copeland Zp295kce Emerson Scroll Compressor",
+      "model": "ZP295KCE"
+    },
+    {
+      "id": "acc-zp29k5e-emerson-copeland",
+      "name": "Zp29k5e Emerson Copeland",
+      "model": "ZP29K5E"
+    },
+    {
+      "id": "acc-zp61k3etfd-emerson-copeland-scroll-compressor",
+      "name": "Zp61k3etfd Emerson Copeland Scroll Compressor",
+      "model": "ZP61K3ETFD"
+    },
+    {
+      "id": "acc-zpd103-scroll-compressor",
+      "name": "Copeland Zpd103 Scroll Compressor",
+      "model": "ZPD103"
+    },
+    {
+      "id": "acc-zr16m3e-twd-551-scroll-copeland-compressor",
+      "name": "Zr16m3e Twd 551 Scroll Copeland Compressor",
+      "model": "ZR16M3E"
+    },
+    {
+      "id": "acc-zr19m3e-emerson-copeland-scroll-compressor",
+      "name": "Zr19m3e Emerson Copeland Scroll Compressor",
+      "model": "ZR19M3E"
+    },
+    {
+      "id": "acc-zxi15-emerson-copeland",
+      "name": "Zxi15 Emerson Copeland",
+      "model": "ZXI15"
+    }
+  ],
+  "manualVerification": [
+    {
+      "id": "legacy-01-1ton-split-ac-compressor",
+      "name": "1 Ton Split AC Compressor",
+      "model": "1TR-SPLIT"
+    },
+    {
+      "id": "legacy-02-lg-vrv-air-conditioner-compressor",
+      "name": "LG VRV Air Conditioner Compressor",
+      "model": "LG-VRV"
+    },
+    {
+      "id": "legacy-03-ductable-air-conditioner-compressor",
+      "name": "Ductable Air Conditioner Compressor",
+      "model": "DUCT-COMM"
+    },
+    {
+      "id": "legacy-04-mitsubishi-ac-compressor",
+      "name": "Mitsubishi AC Compressor",
+      "model": "MITS-ROTARY"
+    },
+    {
+      "id": "legacy-05-samsung-ac-compressor",
+      "name": "Samsung AC Compressor",
+      "model": "SAMS-ROTARY"
+    },
+    {
+      "id": "legacy-07-daikin-air-conditioner-compressor",
+      "name": "Daikin Air Conditioner Compressor",
+      "model": "DAI-SCROLL"
+    },
+    {
+      "id": "legacy-08-rotary-compressor-gmcc-highly-panasonic-lg-samsung",
+      "name": "Rotary Compressor (GMCC / Highly / Panasonic / LG / Samsung)",
+      "model": "ROTARY-MULTI"
+    },
+    {
+      "id": "legacy-23-lg-air-conditioner-compressor",
+      "name": "LG Air Conditioner Compressor",
+      "model": "LG-AC-ROT"
+    },
+    {
+      "id": "legacy-25-split-air-conditioner-compressor",
+      "name": "Split Air Conditioner Compressor",
+      "model": "SPLIT-AC-ROT"
+    },
+    {
+      "id": "legacy-26-carrier-air-conditioner-compressor",
+      "name": "Carrier Air Conditioner Compressor",
+      "model": "CARRIER-AC"
+    },
+    {
+      "id": "legacy-28-sanyo-compressor",
+      "name": "Sanyo Commercial Compressor",
+      "model": "SANYO-COMM"
+    },
+    {
+      "id": "legacy-30-hitachi-ac-dc-inverter-compressor",
+      "name": "Hitachi AC DC Inverter Compressor",
+      "model": "HIT-DC-INV"
+    },
+    {
+      "id": "legacy-31-hitachi-scroll-compressor",
+      "name": "Hitachi Scroll Compressor",
+      "model": "HIT-SCROLL"
+    },
+    {
+      "id": "legacy-33-bluestar-danfoss-ac-compressor",
+      "name": "Blue Star Danfoss AC Compressor",
+      "model": "BLUESTAR-DANFOSS"
+    },
+    {
+      "id": "legacy-34-air-conditioner-compressor",
+      "name": "Air Conditioner Compressor",
+      "model": "GEN-AC-COMP"
+    },
+    {
+      "id": "acc-1-5-ton-air-conditioning-compressor",
+      "name": "1.5 TON Air Conditioning Compressor",
+      "model": "1-5-TON"
+    },
+    {
+      "id": "acc-1-ton-panasonic-rotary-compressor",
+      "name": "1 TON Panasonic Rotary Compressor",
+      "model": "1-TON-PANASONIC"
+    },
+    {
+      "id": "acc-1-ton-rotary-highly-compressor",
+      "name": "1 TON Rotary Highly Compressor",
+      "model": "1-TON-ROTARY"
+    },
+    {
+      "id": "acc-1-ton-toshiba-rotary-compressor",
+      "name": "1 TON Toshiba Rotary Compressor",
+      "model": "1-TON-TOSHIBA"
+    },
+    {
+      "id": "acc-2-ton-mitsibushi-rotary-compressor",
+      "name": "Mitsubishi 2 TON Mitsibushi Rotary Compressor",
+      "model": "2-TON-MITSIBUSHI"
+    },
+    {
+      "id": "acc-2-ton-toshiba-rotary-compressor",
+      "name": "2 TON Toshiba Rotary Compressor",
+      "model": "2-TON-TOSHIBA"
+    },
+    {
+      "id": "acc-all-brand-ac-compressor",
+      "name": "All Brand AC Compressor",
+      "model": "ALL-BRAND-AC"
+    },
+    {
+      "id": "acc-all-typs-of-ac-compressor",
+      "name": "All Typs Of AC Compressor",
+      "model": "ALL-TYPS-OF"
+    },
+    {
+      "id": "acc-bluestar-air-conditioner-compressor",
+      "name": "Blue Star Bluestar Air Conditioner Compressor",
+      "model": "BLUESTAR-AIR-CONDITIONER"
+    },
+    {
+      "id": "acc-copeland-scroll-compressor",
+      "name": "Copeland Scroll Compressor",
+      "model": "COPELAND-SCROLL-COMPRESSOR"
+    },
+    {
+      "id": "acc-daikin-refrigeration-compressors",
+      "name": "Daikin Refrigeration Compressors",
+      "model": "DAIKIN-REFRIGERATION-COMPRESSORS"
+    },
+    {
+      "id": "acc-danfoss-compressor",
+      "name": "Danfoss Compressor",
+      "model": "DANFOSS-COMPRESSOR"
+    },
+    {
+      "id": "acc-danfoss-compressor-sm",
+      "name": "Danfoss Compressor Sm",
+      "model": "DANFOSS-COMPRESSOR-SM"
+    },
+    {
+      "id": "acc-danfoss-reciprocating-compressors",
+      "name": "Danfoss Reciprocating Compressors",
+      "model": "DANFOSS-RECIPROCATING-COMPRESSORS"
+    },
+    {
+      "id": "acc-danfoss-scroll-compressor",
+      "name": "Danfoss Scroll Compressor",
+      "model": "DANFOSS-SCROLL-COMPRESSOR"
+    },
+    {
+      "id": "acc-emerson-copeland-compressor-kce",
+      "name": "Emerson Copeland Compressor Kce",
+      "model": "EMERSON-COPELAND-COMPRESSOR"
+    },
+    {
+      "id": "acc-emerson-copeland-refrigeration-compressor-in-karnataka",
+      "name": "Emerson Copeland Refrigeration Compressor In Karnataka",
+      "model": "EMERSON-COPELAND-REFRIGERATION"
+    },
+    {
+      "id": "acc-emerson-copeland-scroll-compressor",
+      "name": "Emerson Copeland Scroll Compressor",
+      "model": "EMERSON-COPELAND-SCROLL"
+    },
+    {
+      "id": "acc-emerson-copeland-zr-94-compressor",
+      "name": "Emerson Copeland Zr 94 Compressor",
+      "model": "EMERSON-COPELAND-ZR"
+    },
+    {
+      "id": "acc-emerson-kcn",
+      "name": "Copeland Emerson Kcn",
+      "model": "EMERSON-KCN"
+    },
+    {
+      "id": "acc-ffff",
+      "name": "Commercial Sourcing Technical Reference Lot Ffff",
+      "model": "FFFF"
+    },
+    {
+      "id": "acc-gmcc-rotary-refrigeration-compressor",
+      "name": "Gmcc Rotary Refrigeration Compressor",
+      "model": "GMCC-ROTARY-REFRIGERATION"
+    },
+    {
+      "id": "acc-hitachi-all-air-conditioners-compressor",
+      "name": "Hitachi All Air Conditioners Compressor",
+      "model": "HITACHI-ALL-AIR"
+    },
+    {
+      "id": "acc-hitachi-inverter-scroll-compressor",
+      "name": "Hitachi Inverter Scroll Compressor",
+      "model": "HITACHI-INVERTER-SCROLL"
+    },
+    {
+      "id": "acc-hitachi-rotary-compressor-1-5-ton",
+      "name": "Hitachi Rotary Compressor 1.5 TON",
+      "model": "HITACHI-ROTARY-COMPRESSOR"
+    },
+    {
+      "id": "acc-img-20250104-wa0051",
+      "name": "Commercial Sourcing Technical Reference Lot 20250104 Wa0051",
+      "model": "WA0051"
+    },
+    {
+      "id": "acc-img-20250104-wa0053",
+      "name": "Commercial Sourcing Technical Reference Lot 20250104 Wa0053",
+      "model": "WA0053"
+    },
+    {
+      "id": "acc-img-20250104-wa0054",
+      "name": "Commercial Sourcing Technical Reference Lot 20250104 Wa0054",
+      "model": "WA0054"
+    },
+    {
+      "id": "acc-img20240406130206",
+      "name": "Commercial Sourcing Technical Reference Lot 240406130206",
+      "model": "IMG20240406130206"
+    },
+    {
+      "id": "acc-img20240406130243",
+      "name": "Commercial Sourcing Technical Reference Lot 240406130243",
+      "model": "IMG20240406130243"
+    },
+    {
+      "id": "acc-img20240406130301",
+      "name": "Commercial Sourcing Technical Reference Lot 240406130301",
+      "model": "IMG20240406130301"
+    },
+    {
+      "id": "acc-img20240406130540",
+      "name": "Commercial Sourcing Technical Reference Lot 240406130540",
+      "model": "IMG20240406130540"
+    },
+    {
+      "id": "acc-img20240406130949",
+      "name": "Commercial Sourcing Technical Reference Lot 240406130949",
+      "model": "IMG20240406130949"
+    },
+    {
+      "id": "acc-img20240406131730",
+      "name": "Commercial Sourcing Technical Reference Lot 240406131730",
+      "model": "IMG20240406131730"
+    },
+    {
+      "id": "acc-img20240406132138",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132138",
+      "model": "IMG20240406132138"
+    },
+    {
+      "id": "acc-img20240406132200",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132200",
+      "model": "IMG20240406132200"
+    },
+    {
+      "id": "acc-img20240406132247",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132247",
+      "model": "IMG20240406132247"
+    },
+    {
+      "id": "acc-img20240406132827",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132827",
+      "model": "IMG20240406132827"
+    },
+    {
+      "id": "acc-img20240406132910",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132910",
+      "model": "IMG20240406132910"
+    },
+    {
+      "id": "acc-img20240406132939",
+      "name": "Commercial Sourcing Technical Reference Lot 240406132939",
+      "model": "IMG20240406132939"
+    },
+    {
+      "id": "acc-img20240406135452",
+      "name": "Commercial Sourcing Technical Reference Lot 240406135452",
+      "model": "IMG20240406135452"
+    },
+    {
+      "id": "acc-img20240406135556",
+      "name": "Commercial Sourcing Technical Reference Lot 240406135556",
+      "model": "IMG20240406135556"
+    },
+    {
+      "id": "acc-img20240406140346",
+      "name": "Commercial Sourcing Technical Reference Lot 240406140346",
+      "model": "IMG20240406140346"
+    },
+    {
+      "id": "acc-img20240406140355",
+      "name": "Commercial Sourcing Technical Reference Lot 240406140355",
+      "model": "IMG20240406140355"
+    },
+    {
+      "id": "acc-img20240406140423",
+      "name": "Commercial Sourcing Technical Reference Lot 240406140423",
+      "model": "IMG20240406140423"
+    },
+    {
+      "id": "acc-img20240406140624",
+      "name": "Commercial Sourcing Technical Reference Lot 240406140624",
+      "model": "IMG20240406140624"
+    },
+    {
+      "id": "acc-img20240406140647",
+      "name": "Commercial Sourcing Technical Reference Lot 240406140647",
+      "model": "IMG20240406140647"
+    },
+    {
+      "id": "acc-img20240406141137",
+      "name": "Commercial Sourcing Technical Reference Lot 240406141137",
+      "model": "IMG20240406141137"
+    },
+    {
+      "id": "acc-img20240406141153",
+      "name": "Commercial Sourcing Technical Reference Lot 240406141153",
+      "model": "IMG20240406141153"
+    },
+    {
+      "id": "acc-img20240406141228",
+      "name": "Commercial Sourcing Technical Reference Lot 240406141228",
+      "model": "IMG20240406141228"
+    },
+    {
+      "id": "acc-inverter-compressor-daikin-vrv",
+      "name": "Inverter Compressor Daikin VRV",
+      "model": "INVERTER-COMPRESSOR-DAIKIN"
+    },
+    {
+      "id": "acc-lg-vrv-air-conditioner-compressor",
+      "name": "Lg VRV Air Conditioner Compressor",
+      "model": "LG-VRV-AIR"
+    },
+    {
+      "id": "acc-midea-vrv-air-conditioner-compressor",
+      "name": "Midea VRV Air Conditioner Compressor",
+      "model": "MIDEA-VRV-AIR"
+    },
+    {
+      "id": "acc-mitsubishi-rotary-compressor",
+      "name": "Mitsubishi Rotary Compressor",
+      "model": "MITSUBISHI-ROTARY-COMPRESSOR"
+    },
+    {
+      "id": "acc-product",
+      "name": "Product",
+      "model": "PRODUCT"
+    },
+    {
+      "id": "acc-product-jpeg",
+      "name": "Commercial Sourcing Technical Reference Lot Product Jpeg",
+      "model": "PRODUCT-JPEG"
+    },
+    {
+      "id": "acc-rotary-compressor-gmcc-highly-panasonic-lg-samsung",
+      "name": "Rotary Compressor Gmcc Highly Panasonic Lg Samsung",
+      "model": "ROTARY-COMPRESSOR-GMCC"
+    },
+    {
+      "id": "acc-rotary-highly-compressor",
+      "name": "Rotary Highly Compressor",
+      "model": "ROTARY-HIGHLY-COMPRESSOR"
+    },
+    {
+      "id": "acc-rotary-refrigeration-compressor",
+      "name": "Rotary Refrigeration Compressor",
+      "model": "ROTARY-REFRIGERATION-COMPRESSOR"
+    },
+    {
+      "id": "acc-samsung-rotary-compressor-1-5-ton",
+      "name": "Samsung Rotary Compressor 1.5 TON",
+      "model": "SAMSUNG-ROTARY-COMPRESSOR"
+    },
+    {
+      "id": "acc-samsung-rotary-compressor-2ton",
+      "name": "Samsung Rotary Compressor 2ton",
+      "model": "2TON"
+    },
+    {
+      "id": "acc-samsung-vrv-air-conditioner-compressor",
+      "name": "Samsung VRV Air Conditioner Compressor",
+      "model": "SAMSUNG-VRV-AIR"
+    },
+    {
+      "id": "acc-scroll-compressor-all-brands",
+      "name": "Scroll Compressor All Brands",
+      "model": "SCROLL-COMPRESSOR-ALL"
+    },
+    {
+      "id": "acc-tecumseh-aw-compressor",
+      "name": "Tecumseh Aw Compressor",
+      "model": "TECUMSEH-AW-COMPRESSOR"
+    },
+    {
+      "id": "acc-toshiba-vrv-air-conditioner-compressor",
+      "name": "Toshiba VRV Air Conditioner Compressor",
+      "model": "TOSHIBA-VRV-AIR"
+    },
+    {
+      "id": "acc-voltas-air-conditioner-compressor",
+      "name": "Voltas Air Conditioner Compressor",
+      "model": "VOLTAS-AIR-CONDITIONER"
+    },
+    {
+      "id": "acc-vrv-vrf-air-conditioner-compressor",
+      "name": "VRV VRF Air Conditioner Compressor",
+      "model": "VRV-VRF-AIR"
+    },
+    {
+      "id": "acc-whatsapp-image-2023-12-11-at-14-22-37",
+      "name": "Commercial Sourcing Technical Reference Lot 2023 12 11 At 1",
+      "model": "WHATSAPP-IMAGE-2023"
+    }
+  ],
+  "failed": [
+    {
+      "id": "lg-hq034p-rotary",
+      "name": "LG Commercial Rotary Compressor HQ034P",
+      "model": "HQ034P",
+      "reason": "URL returned HTML without downloadable PDF links (http://www.tlakovapanev.cz/komp_lg.htm)",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIsusf-lFT2zwIZUJPCeLH6z561RcthQ6fSOmzVh20fVjitq2N7f-9SC3UKr5oLigQh4F6x2_eYRNHVlpjzp8TsrlB3zn3xKFeWVrYPl7mvXqvClEog7F3k2mFWw=="
+    },
+    {
+      "id": "acc-panasonic-scn603-scroll-compressor",
+      "name": "Panasonic Scn603 Scroll Compressor",
+      "model": "SCN603",
+      "reason": "Brand \"Panasonic\" not found in PDF text",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW98GMGn2SeCDrEMF2mFZttMG7X00qlPi2heSTq8KNFFOA0cbf9Xb1Hv8-FkV1CyMAPRnhV5V0mK_iOKhC8zUzj-mX5GjirwUQ36v_K4bK98xeOBPKF08Rvsb-DtsUhgu1IqURjd1NLJAb4fzJy9AZjYtvZgyJdA6i483Sf7sB5g2YL1yyGwpELlrBFA0MiuYxBQ3rq417LQ=="
+    },
+    {
+      "id": "acc-panasonic-scn903h8a-scroll-compressor",
+      "name": "Panasonic Scn903h8a Scroll Compressor",
+      "model": "SCN903H8A",
+      "reason": "fetch failed",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvuHli_pvAZOomfK8Hk2JfdCepHbzCdq2T8gNKkFNI-9aPFNyRI9d1gG6Uq0EDacakIDKRDl3x5GNMQ3KpxR-JsvD8VfnDkJcQBc1ZMYB_4msCmW5rjk5RIs3jbQeAy5Kfp8T7AA4egvE9PI2ajczBrdXrkIajYoGb8LiFRFVG2GYyr82S-KmY6AicoF7y"
+    }
+  ]
+}

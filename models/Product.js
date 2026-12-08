@@ -177,6 +177,21 @@ const productSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.Mixed,
       default: null,
     },
+    pdfUrl: {
+      type: String,
+      trim: true,
+      default: '',
+    },
+    pdfTitle: {
+      type: String,
+      trim: true,
+      default: '',
+    },
+    pdfSourceUrl: {
+      type: String,
+      trim: true,
+      default: '',
+    },
     downloads: {
       type: [mongoose.Schema.Types.Mixed],
       default: [],

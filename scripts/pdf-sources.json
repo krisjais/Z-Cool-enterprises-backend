@@ -1,0 +1,50 @@
+[
+  {
+    "id": "acc-bitzer-4pes-12y-40p-compressor",
+    "model": "4PES",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxE2jYe7E74flZd6OdPVrl-n5Q9Lb-632mnrJR7Fh31BQvUGMRN2Q5SLAFYEZ7WzEsPd823llUklYw1LHt8dkOd7WLGKPPshGYI5Mq7bpF4YKQ_mSGyp2JWDv1lJe4GOCGqx5eF52Sg_110syhULghEZMTvU4a0psGXKTr",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGD9VzE8mnAnRJp2TuDi0s-KaUbhEJsP6rUxZjFKjV-MmbMkXnG9PrVTWkfyWvoNyrvtDbNdhOI8WmVSCyDuUV263gZp0niO3ozbNDrY6AspgfhnT6qmHsjLe9Kg6ZuthqDKACOWFhQ486sgtFLpFNnpTq9WoUuuFJzmnYO9g=="
+    ]
+  },
+  {
+    "id": "acc-bitzer-chiller-compressor-4ces-9y",
+    "model": "4CES",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv0E7w-n2YjMFmZFmeojUP45ejKe9v-loZvsr1oYZb6aLxgauJU7XVH6DsywG8y_kSN_pkFirlubkYiS64usYJkg6TOql_L7EwD0ktI5JsnwSA7zBhVlYGt01z0wrXMw4qwb4U-J3-PrCk0ln-B6JwEQ72fZf5Ijy_7cA=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAtLlO5sDJGYYerErD0ACXFz7bDiHXbFlRNLPVDvPuK8Il1z77ggMOJpyPwORLjWIa16PVpgUkBV6rVrD9PYssw-Kc3J-EUCXdNrk-4voq8cZpG1GeYG1CmYQyY4XavA1jasjzYfFrKHeIq7cCx_ob6Q=="
+    ]
+  },
+  {
+    "id": "acc-semi-hermetic-compressor-bitzer-2ces-3y-40s",
+    "model": "2CES",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgFesji9wjzVL_iz4xVovjls16oKi3SqYN0mK3ei20MnuJDFe2maucsJ13AwRzYaLVOuqdyHYNevxj7yEivaFVXFSWk2pGs1gltOVL9MAKBFmnS78PXU_6dTlMMAPvO1x-kKQwOWLwr5HZk9ROz8NRevUWEMsUgcNyJaOA",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRe1XdIgfq_kfx7icZy1ZY4LsqGes78c0SnrGLzgsAceFEyV6x11AEhGa-ToG0c_tJ_fhc62GSHAh016-B-ATzZEKX2tlj4yQAW9UFXmvy4DXNzAw1UoDz0hu1YVfuRYZdFg=="
+    ]
+  },
+  {
+    "id": "acc-panasonic-scn603-scroll-compressor",
+    "model": "SCN603",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuEF2I4jy31RCTLtrNaJjD_c1nssrGNWIGZNLNZ40hJONp7TtvHdtCgpjKLx5DdJBG8-wlAOAu-0bfw6uchC1hYc5oStM73Et1ym_9RyuasribaEW0jM_COsYN9mTYn_wYMOsQ569Y4FnHqgZuxA1wROU4Ciw2bBE8u31z7Lt1YDZleiYcl_mAUn6zdsho",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW98GMGn2SeCDrEMF2mFZttMG7X00qlPi2heSTq8KNFFOA0cbf9Xb1Hv8-FkV1CyMAPRnhV5V0mK_iOKhC8zUzj-mX5GjirwUQ36v_K4bK98xeOBPKF08Rvsb-DtsUhgu1IqURjd1NLJAb4fzJy9AZjYtvZgyJdA6i483Sf7sB5g2YL1yyGwpELlrBFA0MiuYxBQ3rq417LQ=="
+    ]
+  },
+  {
+    "id": "acc-panasonic-scn903h8a-scroll-compressor",
+    "model": "SCN903H8A",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF394ZNM3IGuKFhsD7w9cicNZixJ7Tp0H7Rc9vQ_9FJdUG-rqTITr0rj816ufMN1xMbVZfGA1bO-LN-V_Avgji1RtkbDImuUqYd9CYdiQYy2pDTMytBl6mQF_lhfxLyuvRZd0TCa7FyD4LPq7DqTbLNoAOpEUS-FsScnTS5zt0SvQJ3ka73CMLwuF3kU0qX",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvuHli_pvAZOomfK8Hk2JfdCepHbzCdq2T8gNKkFNI-9aPFNyRI9d1gG6Uq0EDacakIDKRDl3x5GNMQ3KpxR-JsvD8VfnDkJcQBc1ZMYB_4msCmW5rjk5RIs3jbQeAy5Kfp8T7AA4egvE9PI2ajczBrdXrkIajYoGb8LiFRFVG2GYyr82S-KmY6AicoF7y"
+    ]
+  },
+  {
+    "id": "lg-hq034p-rotary",
+    "model": "HQ034P",
+    "candidateUrls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWP98nSP87KUfvgOa6lu7DrO9wA0vWo7Fs1C3bV35PE4uJ1H_A3xhUSS857umF8i03TSyOj6YV8qunch4RlHxPga2PD19Numf2Nbo4JsmDb-8ipiSfuUTmXNVUKh5kDA6nYPQdW72Wev36PQXEWYXMHA_4yTP8FnM=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIsusf-lFT2zwIZUJPCeLH6z561RcthQ6fSOmzVh20fVjitq2N7f-9SC3UKr5oLigQh4F6x2_eYRNHVlpjzp8TsrlB3zn3xKFeWVrYPl7mvXqvClEog7F3k2mFWw=="
+    ]
+  }
+]
