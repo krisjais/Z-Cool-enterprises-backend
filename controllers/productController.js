@@ -146,25 +146,32 @@ exports.getProducts = async (req, res) => {
 
     const searchTerm = (search || q || '').trim();
     if (searchTerm) {
-      const searchRegex = new RegExp(searchTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
-      const orClauses = [
-        { name: searchRegex },
-        { code: searchRegex },
-        { modelNumber: searchRegex },
-        { brand: searchRegex },
-        { category: searchRegex },
-        { type: searchRegex },
-        { shortDescription: searchRegex },
-        { description: searchRegex },
-        { 'specifications.key': searchRegex },
-        { 'specifications.value': searchRegex },
-      ];
+      const tokens = searchTerm.split(/\s+/).filter(Boolean);
+      const tokenAndClauses = tokens.map((tok) => {
+        const tokenRegex = new RegExp(tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i');
+        return {
+          $or: [
+            { name: tokenRegex },
+            { code: tokenRegex },
+            { modelNumber: tokenRegex },
+            { brand: tokenRegex },
+            { category: tokenRegex },
+            { type: tokenRegex },
+            { shortDescription: tokenRegex },
+            { description: tokenRegex },
+            { 'specifications.key': tokenRegex },
+            { 'specifications.value': tokenRegex },
+          ],
+        };
+      });
 
       if (query.$or) {
-        query.$and = [{ $or: query.$or }, { $or: orClauses }];
+        query.$and = [{ $or: query.$or }, ...tokenAndClauses];
         delete query.$or;
+      } else if (query.$and) {
+        query.$and.push(...tokenAndClauses);
       } else {
-        query.$or = orClauses;
+        query.$and = tokenAndClauses;
       }
     }
 
